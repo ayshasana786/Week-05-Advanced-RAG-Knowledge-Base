@@ -1,0 +1,13 @@
+Security Policy
+
+Company information must be protected against unauthorized access, modification, disclosure, or loss.
+
+Passwords must not be shared with other people.
+
+Sensitive company information should only be accessed by authorized employees.
+
+Employees should report suspicious emails, unauthorized access, lost devices, and other security incidents immediately.
+
+Confidential documents must not be uploaded to unauthorized external services.
+
+Access to company systems should follow the principle of least privilege.

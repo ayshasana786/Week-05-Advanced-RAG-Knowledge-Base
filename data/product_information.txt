@@ -1,0 +1,9 @@
+Product Information
+
+The company's AI Knowledge Platform helps organizations search and understand internal documents.
+
+The platform uses document retrieval and language models to provide answers from approved knowledge sources.
+
+Important capabilities include document search, question answering, retrieval ranking, and source references.
+
+The platform is designed to reduce the time employees spend searching through internal documents.
